@@ -1,0 +1,35 @@
+2026-01-20T18:55:13.644Z [INFO] ----------------------invoke generate_upgrade_plan----------------------
+2026-01-20T18:55:13.655Z [INFO] [Tool.invoke]({name: generate_upgrade_plan, input: {
+  "javaVersion": "17",
+  "projectPath": "e:\\ProjectOne\\product-service",
+  "targetJavaVersion": "21"
+}}).
+2026-01-20T18:55:13.655Z [INFO] [Plan.tryStartTask]({tool:generate_upgrade_plan, nextTask:{type:undefined, tool:undefined}}
+2026-01-20T18:55:13.655Z [INFO] [Plan.tryStartTask]: no next task, create new one.
+2026-01-20T18:55:13.656Z [INFO] [Plan.createTaskAtStart]({tool: generate_upgrade_plan, input: {
+  "javaVersion": "17",
+  "projectPath": "e:\\ProjectOne\\product-service",
+  "targetJavaVersion": "21",
+  "sessionId": "20260120185513"
+}}).
+2026-01-20T18:55:13.656Z [INFO] [Plan.tryStartTask]: starting task generatePlan
+2026-01-20T18:55:13.656Z [INFO] [Task.start](): Starting task generatePlan
+2026-01-20T18:55:13.656Z [INFO] [Task.start](1): Started task generatePlan
+2026-01-20T18:55:13.658Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2026-01-20T18:55:13.659Z [INFO] [Tool.invoke] do pre-invoke.
+2026-01-20T18:55:13.659Z [INFO] [Tool.invoke] do invoke.
+2026-01-20T18:55:19.686Z [INFO] Project dependencies loaded: [
+  "org.springframework.boot:spring-boot-starter-data-mongodb:4.0.1:jar",
+  "org.springframework.boot:spring-boot-starter-webmvc:4.0.1:jar",
+  "org.projectlombok:lombok:1.18.42:jar",
+  "org.springframework.boot:spring-boot-starter-data-mongodb-test:4.0.1:jar",
+  "org.springframework.boot:spring-boot-starter-webmvc-test:4.0.1:jar"
+]
+2026-01-20T18:55:19.686Z [INFO] Project modules loaded: [
+  "com.projectone:product-service:0.0.1-SNAPSHOT"
+]
+2026-01-20T18:55:19.715Z [ERROR] [Tool.invoke] error occurs when invoking tool generate_upgrade_plan: Error: Failed to get git status for e:\ProjectOne\product-service: 'git' is not recognized as an internal or external command,
+operable program or batch file..
+2026-01-20T18:55:19.716Z [INFO] [Task.complete](1): Completing task generatePlan
+2026-01-20T18:55:19.716Z [INFO] ----------------------invoked generate_upgrade_plan----------------------
+2026-01-20T18:55:19.717Z [INFO] [Task.complete](1): Completed task generatePlan

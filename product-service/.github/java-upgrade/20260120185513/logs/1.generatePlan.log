@@ -1,0 +1,651 @@
+2026-01-20T18:55:13.659Z [INFO] Initializing project configuration...
+2026-01-20T18:55:13.659Z [INFO] Project e:\ProjectOne\product-service is a maven project, try to get java version from pom.xml
+2026-01-20T18:55:13.660Z [INFO] Project java version: 17
+2026-01-20T18:55:13.660Z [INFO] Maven project detected.
+2026-01-20T18:55:13.661Z [INFO] Build tool type: mvnw
+2026-01-20T18:55:13.669Z [INFO] [Environment] Running command (Java 17): java -version
+java version "17.0.12" 2024-07-16 LTS
+Java(TM) SE Runtime Environment (build 17.0.12+8-LTS-286)
+Java HotSpot(TM) 64-Bit Server VM (build 17.0.12+8-LTS-286, mixed mode, sharing)
+2026-01-20T18:55:13.773Z [INFO] [JdkEnvironment] Got real Java version: 17.0.12
+2026-01-20T18:55:13.773Z [INFO] JDK: {
+  "name": "java",
+  "path": "C:\\Program Files\\Java\\jdk-17\\bin",
+  "version": "17"
+}
+2026-01-20T18:55:13.782Z [INFO] [Environment] Running command (Java 17): mvnw --version
+Apache Maven 3.9.12 (848fbb4bf2d427b72bdb2471c22fced7ebd9a7a1)
+Maven home: C:\Users\dell\.m2\wrapper\dists\apache-maven-3.9.12\59fe215c0ad6947fea90184bf7add084544567b927287592651fda3782e0e798
+Java version: 17.0.12, vendor: Oracle Corporation, runtime: C:\Program Files\Java\jdk-17
+Default locale: en_US, platform encoding: UTF-8
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+2026-01-20T18:55:14.561Z [INFO] Real build tool version: 3.9.12
+2026-01-20T18:55:14.561Z [INFO] Build tool: {
+  "name": "mvnw",
+  "path": ".",
+  "version": "3.9.12"
+}
+2026-01-20T18:55:14.561Z [INFO] Project config: {
+  "buildTool": {
+    "path": ".",
+    "name": "mvnw",
+    "version": "3.9.12"
+  },
+  "jdk": {
+    "path": "C:\\Program Files\\Java\\jdk-17\\bin",
+    "version": "17",
+    "name": "java"
+  },
+  "name": "product-service",
+  "dir": "e:\\ProjectOne\\product-service"
+}
+2026-01-20T18:55:14.561Z [INFO] Project configuration initialized: {
+  "buildTool": {
+    "path": ".",
+    "name": "mvnw",
+    "version": "3.9.12"
+  },
+  "jdk": {
+    "path": "C:\\Program Files\\Java\\jdk-17\\bin",
+    "version": "17",
+    "name": "java"
+  },
+  "name": "product-service",
+  "dir": "e:\\ProjectOne\\product-service"
+}
+2026-01-20T18:55:14.561Z [INFO] Initializing upgrade goals...
+2026-01-20T18:55:14.566Z [INFO] [Environment] Running command (Java 17): mvnw dependency:tree -B
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.projectone:product-service >-------------------
+[INFO] Building product-service 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- dependency:3.9.0:tree (default-cli) @ product-service ---
+[INFO] com.projectone:product-service:jar:0.0.1-SNAPSHOT
+[INFO] +- org.springframework.boot:spring-boot-starter-data-mongodb:jar:4.0.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-mongodb:jar:4.0.1:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-mongodb:jar:4.0.1:compile
+[INFO] |  |  \- org.mongodb:mongodb-driver-sync:jar:5.6.2:compile
+[INFO] |  |     +- org.mongodb:bson:jar:5.6.2:compile
+[INFO] |  |     \- org.mongodb:mongodb-driver-core:jar:5.6.2:compile
+[INFO] |  |        \- org.mongodb:bson-record-codec:jar:5.6.2:runtime
+[INFO] |  \- org.springframework.boot:spring-boot-data-mongodb:jar:4.0.1:compile
+[INFO] |     +- org.springframework.boot:spring-boot-data-commons:jar:4.0.1:compile
+[INFO] |     |  +- org.springframework.boot:spring-boot-persistence:jar:4.0.1:compile
+[INFO] |     |  \- org.springframework.data:spring-data-commons:jar:4.0.1:compile
+[INFO] |     +- org.springframework.boot:spring-boot-transaction:jar:4.0.1:compile
+[INFO] |     |  \- org.springframework:spring-tx:jar:7.0.2:compile
+[INFO] |     \- org.springframework.data:spring-data-mongodb:jar:5.0.1:compile
+[INFO] |        +- org.springframework:spring-context:jar:7.0.2:compile
+[INFO] |        +- org.springframework:spring-beans:jar:7.0.2:compile
+[INFO] |        +- org.springframework:spring-expression:jar:7.0.2:compile
+[INFO] |        \- org.slf4j:slf4j-api:jar:2.0.17:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-webmvc:jar:4.0.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:4.0.1:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:4.0.1:compile
+[INFO] |  |  |  +- ch.qos.logback:logback-classic:jar:1.5.22:compile
+[INFO] |  |  |  |  \- ch.qos.logback:logback-core:jar:1.5.22:compile
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.25.3:compile
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.25.3:compile
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:2.0.17:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:4.0.1:compile
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:3.0.0:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:2.5:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jackson:jar:4.0.1:compile
+[INFO] |  |  \- org.springframework.boot:spring-boot-jackson:jar:4.0.1:compile
+[INFO] |  |     \- tools.jackson.core:jackson-databind:jar:3.0.3:compile
+[INFO] |  |        +- com.fasterxml.jackson.core:jackson-annotations:jar:2.20:compile
+[INFO] |  |        \- tools.jackson.core:jackson-core:jar:3.0.3:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:4.0.1:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-tomcat-runtime:jar:4.0.1:compile
+[INFO] |  |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:11.0.15:compile
+[INFO] |  |  |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:11.0.15:compile
+[INFO] |  |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:11.0.15:compile
+[INFO] |  |  \- org.springframework.boot:spring-boot-tomcat:jar:4.0.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-http-converter:jar:4.0.1:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:4.0.1:compile
+[INFO] |  |  \- org.springframework:spring-web:jar:7.0.2:compile
+[INFO] |  |     \- io.micrometer:micrometer-observation:jar:1.16.1:compile
+[INFO] |  |        \- io.micrometer:micrometer-commons:jar:1.16.1:compile
+[INFO] |  \- org.springframework.boot:spring-boot-webmvc:jar:4.0.1:compile
+[INFO] |     +- org.springframework.boot:spring-boot-servlet:jar:4.0.1:compile
+[INFO] |     \- org.springframework:spring-webmvc:jar:7.0.2:compile
+[INFO] |        \- org.springframework:spring-aop:jar:7.0.2:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.42:compile (optional)
+[INFO] +- org.springframework.boot:spring-boot-starter-data-mongodb-test:jar:4.0.1:test
+[INFO] |  +- org.springframework.boot:spring-boot-starter-test:jar:4.0.1:test
+[INFO] |  |  +- org.springframework.boot:spring-boot-test:jar:4.0.1:test
+[INFO] |  |  +- org.springframework.boot:spring-boot-test-autoconfigure:jar:4.0.1:test
+[INFO] |  |  +- com.jayway.jsonpath:json-path:jar:2.10.0:test
+[INFO] |  |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.4:test
+[INFO] |  |  |  \- jakarta.activation:jakarta.activation-api:jar:2.1.4:test
+[INFO] |  |  +- net.minidev:json-smart:jar:2.6.0:test
+[INFO] |  |  |  \- net.minidev:accessors-smart:jar:2.6.0:test
+[INFO] |  |  |     \- org.ow2.asm:asm:jar:9.7.1:test
+[INFO] |  |  +- org.assertj:assertj-core:jar:3.27.6:test
+[INFO] |  |  |  \- net.bytebuddy:byte-buddy:jar:1.17.8:test
+[INFO] |  |  +- org.awaitility:awaitility:jar:4.3.0:test
+[INFO] |  |  +- org.hamcrest:hamcrest:jar:3.0:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter:jar:6.0.1:test
+[INFO] |  |  |  +- org.junit.jupiter:junit-jupiter-api:jar:6.0.1:test
+[INFO] |  |  |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  |  |  +- org.junit.platform:junit-platform-commons:jar:6.0.1:test
+[INFO] |  |  |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  |  |  +- org.junit.jupiter:junit-jupiter-params:jar:6.0.1:test
+[INFO] |  |  |  \- org.junit.jupiter:junit-jupiter-engine:jar:6.0.1:test
+[INFO] |  |  |     \- org.junit.platform:junit-platform-engine:jar:6.0.1:test
+[INFO] |  |  +- org.mockito:mockito-core:jar:5.20.0:test
+[INFO] |  |  |  +- net.bytebuddy:byte-buddy-agent:jar:1.17.8:test
+[INFO] |  |  |  \- org.objenesis:objenesis:jar:3.3:test
+[INFO] |  |  +- org.mockito:mockito-junit-jupiter:jar:5.20.0:test
+[INFO] |  |  +- org.skyscreamer:jsonassert:jar:1.5.3:test
+[INFO] |  |  |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[INFO] |  |  +- org.springframework:spring-core:jar:7.0.2:compile
+[INFO] |  |  |  +- commons-logging:commons-logging:jar:1.3.5:compile
+[INFO] |  |  |  \- org.jspecify:jspecify:jar:1.0.0:compile
+[INFO] |  |  +- org.springframework:spring-test:jar:7.0.2:test
+[INFO] |  |  \- org.xmlunit:xmlunit-core:jar:2.10.4:test
+[INFO] |  \- org.springframework.boot:spring-boot-data-mongodb-test:jar:4.0.1:test
+[INFO] \- org.springframework.boot:spring-boot-starter-webmvc-test:jar:4.0.1:test
+[INFO]    +- org.springframework.boot:spring-boot-starter-jackson-test:jar:4.0.1:test
+[INFO]    +- org.springframework.boot:spring-boot-webmvc-test:jar:4.0.1:test
+[INFO]    |  \- org.springframework.boot:spring-boot-web-server:jar:4.0.1:compile
+[INFO]    \- org.springframework.boot:spring-boot-resttestclient:jar:4.0.1:test
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.230 s
+[INFO] Finished at: 2026-01-21T00:25:17+05:30
+[INFO] ------------------------------------------------------------------------
+2026-01-20T18:55:17.626Z [INFO] [MavenBuildTool] Successfully got dependency tree of e:\ProjectOne\product-service
+2026-01-20T18:55:17.627Z [INFO] [MavenBuildTool] Getting Java version of e:\ProjectOne\product-service from pom.xml
+2026-01-20T18:55:17.627Z [INFO] [MavenBuildTool] Searching for pom.xml files in e:\ProjectOne\product-service
+2026-01-20T18:55:17.627Z [INFO] [MavenBuildTool] Getting all module coordinates of e:\ProjectOne\product-service
+2026-01-20T18:55:17.627Z [INFO] [MavenBuildTool] Getting effective POMs of e:\ProjectOne\product-service
+2026-01-20T18:55:17.627Z [INFO] [Environment] Running command (Java 17): mvnw help:effective-pom -Doutput=effective-pom-66848ab2-11b9-4a15-9a2c-038044a4f50c.log
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.projectone:product-service >-------------------
+[INFO] Building product-service 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- help:3.5.1:effective-pom (default-cli) @ product-service ---
+[INFO] Effective-POM written to: e:\ProjectOne\product-service\effective-pom-66848ab2-11b9-4a15-9a2c-038044a4f50c.log
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.610 s
+[INFO] Finished at: 2026-01-21T00:25:19+05:30
+[INFO] ------------------------------------------------------------------------
+2026-01-20T18:55:19.673Z [INFO] [MavenBuildTool] Found pom.xml files: e:\ProjectOne\product-service\pom.xml
+2026-01-20T18:55:19.674Z [INFO] [MavenBuildTool] Java version found in e:\ProjectOne\product-service\pom.xml: 17
+2026-01-20T18:55:19.675Z [INFO] Source Java version: 17
+2026-01-20T18:55:19.675Z [INFO] validateAndUpdateTargets, targets: [object Object]
+2026-01-20T18:55:19.675Z [WARN] Upgrading project with Spring Boot 4.0.1 is not supported.
+2026-01-20T18:55:19.675Z [INFO] validateAndUpdateTargets, targets: [object Object], group:Spring Boot
+2026-01-20T18:55:19.675Z [WARN] No source dependencies found for Spring Framework. Skipping target dependency validation
+2026-01-20T18:55:19.676Z [INFO] validateAndUpdateTargets, targets: [object Object], group:Spring Framework
+2026-01-20T18:55:19.676Z [WARN] No source dependencies found for Spring Security. Skipping target dependency validation
+2026-01-20T18:55:19.676Z [INFO] validateAndUpdateTargets, targets: [object Object], group:Spring Security
+2026-01-20T18:55:19.676Z [WARN] No source dependencies found for Jakarta EE. Skipping target dependency validation
+2026-01-20T18:55:19.676Z [INFO] validateAndUpdateTargets, targets: [object Object], group:Jakarta EE
+2026-01-20T18:55:19.676Z [WARN] No source dependencies found for JUnit. Skipping target dependency validation
+2026-01-20T18:55:19.676Z [INFO] validateAndUpdateTargets, targets: [object Object], group:JUnit
+2026-01-20T18:55:19.676Z [INFO] validateAndUpdateTargets, targets: [object Object], group:Java
+2026-01-20T18:55:19.676Z [INFO] validateAndUpdateTargets, userTargets: [object Object]
+2026-01-20T18:55:19.677Z [INFO] initUpgradeGoal, targetDeps: [object Object]
+2026-01-20T18:55:19.677Z [INFO] Upgrade goal initialized: [
+  {
+    "name": "Java",
+    "groupId": "java",
+    "artifactId": "*",
+    "version": "21",
+    "recipes": [
+      {
+        "id": "com.microsoft.java.UpgradeToJava21",
+        "name": "Upgrade from Java 8 to Java 21",
+        "description": "Migrate Java 8 to Java 21.",
+        "url": "https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava21",
+        "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.UpgradeToJava21` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 21 from any previous version larger than Java 8.\n"
+      }
+    ],
+    "supportedSources": [
+      {
+        "groupId": "java",
+        "artifactId": "*",
+        "version": ">=8 <21"
+      },
+      {
+        "name": "Java",
+        "groupId": "java",
+        "artifactId": "*",
+        "version": "11",
+        "recipes": [
+          {
+            "id": "com.microsoft.java.UpgradeToJava11",
+            "name": "Upgrade from Java 8 to Java 11",
+            "description": "Migrate Java 8 to Java 11.",
+            "url": "https://docs.openrewrite.org/recipes/java/migrate/java8tojava11",
+            "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.Java8toJava11` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 11 from any previous version larger than Java 8.\n"
+          }
+        ],
+        "supportedSources": [
+          {
+            "groupId": "java",
+            "artifactId": "*",
+            "version": ">=8 <11"
+          }
+        ],
+        "effects": [
+          {
+            "groupId": "java",
+            "artifactId": "*",
+            "version": "11"
+          }
+        ]
+      },
+      {
+        "name": "Java",
+        "groupId": "java",
+        "artifactId": "*",
+        "version": "17",
+        "recipes": [
+          {
+            "id": "com.microsoft.java.UpgradeToJava17",
+            "name": "Upgrade from Java 8 to Java 17",
+            "description": "Migrate Java 8 to Java 17.",
+            "url": "https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava17",
+            "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.UpgradeToJava17` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 17 from any previous version larger than Java 8.\n"
+          }
+        ],
+        "supportedSources": [
+          {
+            "groupId": "java",
+            "artifactId": "*",
+            "version": ">=8 <17"
+          },
+          {
+            "name": "Java",
+            "groupId": "java",
+            "artifactId": "*",
+            "version": "11",
+            "recipes": [
+              {
+                "id": "com.microsoft.java.UpgradeToJava11",
+                "name": "Upgrade from Java 8 to Java 11",
+                "description": "Migrate Java 8 to Java 11.",
+                "url": "https://docs.openrewrite.org/recipes/java/migrate/java8tojava11",
+                "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.Java8toJava11` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 11 from any previous version larger than Java 8.\n"
+              }
+            ],
+            "supportedSources": [
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": ">=8 <11"
+              }
+            ],
+            "effects": [
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": "11"
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "groupId": "java",
+            "artifactId": "*",
+            "version": "17"
+          }
+        ]
+      }
+    ],
+    "effects": [
+      {
+        "groupId": "java",
+        "artifactId": "*",
+        "version": "21"
+      }
+    ]
+  }
+]
+2026-01-20T18:55:19.677Z [INFO] Initializing upgrade options...
+2026-01-20T18:55:19.677Z [INFO] Source Java version: 17
+2026-01-20T18:55:19.677Z [INFO] Source JDK: {"name":"java","path":"C:\\Program Files\\Java\\jdk-17\\bin","version":"17"}
+2026-01-20T18:55:19.677Z [INFO] Target Java version: 21
+2026-01-20T18:55:19.685Z [INFO] Target JDK: undefined
+2026-01-20T18:55:19.685Z [INFO] Maven project detected.
+2026-01-20T18:55:19.685Z [INFO] Build tool type: mvnw
+2026-01-20T18:55:19.685Z [INFO] Build tool: {"name":"mvnw","path":".","version":""}
+2026-01-20T18:55:19.685Z [INFO] Working branch: appmod/java-upgrade-20260120185513
+2026-01-20T18:55:19.686Z [INFO] Upgrade options initialized: {
+  "target": {
+    "jdk": {},
+    "dependencies": [
+      {
+        "name": "Java",
+        "groupId": "java",
+        "artifactId": "*",
+        "version": "21",
+        "recipes": [
+          {
+            "id": "com.microsoft.java.UpgradeToJava21",
+            "name": "Upgrade from Java 8 to Java 21",
+            "description": "Migrate Java 8 to Java 21.",
+            "url": "https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava21",
+            "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.UpgradeToJava21` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 21 from any previous version larger than Java 8.\n"
+          }
+        ],
+        "supportedSources": [
+          {
+            "groupId": "java",
+            "artifactId": "*",
+            "version": ">=8 <21"
+          },
+          {
+            "name": "Java",
+            "groupId": "java",
+            "artifactId": "*",
+            "version": "11",
+            "recipes": [
+              {
+                "id": "com.microsoft.java.UpgradeToJava11",
+                "name": "Upgrade from Java 8 to Java 11",
+                "description": "Migrate Java 8 to Java 11.",
+                "url": "https://docs.openrewrite.org/recipes/java/migrate/java8tojava11",
+                "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.Java8toJava11` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 11 from any previous version larger than Java 8.\n"
+              }
+            ],
+            "supportedSources": [
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": ">=8 <11"
+              }
+            ],
+            "effects": [
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": "11"
+              }
+            ]
+          },
+          {
+            "name": "Java",
+            "groupId": "java",
+            "artifactId": "*",
+            "version": "17",
+            "recipes": [
+              {
+                "id": "com.microsoft.java.UpgradeToJava17",
+                "name": "Upgrade from Java 8 to Java 17",
+                "description": "Migrate Java 8 to Java 17.",
+                "url": "https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava17",
+                "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.UpgradeToJava17` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 17 from any previous version larger than Java 8.\n"
+              }
+            ],
+            "supportedSources": [
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": ">=8 <17"
+              },
+              {
+                "name": "Java",
+                "groupId": "java",
+                "artifactId": "*",
+                "version": "11",
+                "recipes": [
+                  {
+                    "id": "com.microsoft.java.UpgradeToJava11",
+                    "name": "Upgrade from Java 8 to Java 11",
+                    "description": "Migrate Java 8 to Java 11.",
+                    "url": "https://docs.openrewrite.org/recipes/java/migrate/java8tojava11",
+                    "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.Java8toJava11` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 11 from any previous version larger than Java 8.\n"
+                  }
+                ],
+                "supportedSources": [
+                  {
+                    "groupId": "java",
+                    "artifactId": "*",
+                    "version": ">=8 <11"
+                  }
+                ],
+                "effects": [
+                  {
+                    "groupId": "java",
+                    "artifactId": "*",
+                    "version": "11"
+                  }
+                ]
+              }
+            ],
+            "effects": [
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": "17"
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "groupId": "java",
+            "artifactId": "*",
+            "version": "21"
+          }
+        ]
+      }
+    ],
+    "buildTool": {
+      "name": "mvnw",
+      "path": ".",
+      "version": ""
+    }
+  },
+  "workingBranch": "appmod/java-upgrade-20260120185513",
+  "runTests": true
+}
+2026-01-20T18:55:19.686Z [INFO] Project dependencies loaded: [
+  "org.springframework.boot:spring-boot-starter-data-mongodb:4.0.1:jar",
+  "org.springframework.boot:spring-boot-starter-webmvc:4.0.1:jar",
+  "org.projectlombok:lombok:1.18.42:jar",
+  "org.springframework.boot:spring-boot-starter-data-mongodb-test:4.0.1:jar",
+  "org.springframework.boot:spring-boot-starter-webmvc-test:4.0.1:jar"
+]
+2026-01-20T18:55:19.686Z [INFO] Project modules loaded: [
+  "com.projectone:product-service:0.0.1-SNAPSHOT"
+]
+2026-01-20T18:55:19.686Z [INFO] done initializing context.
+2026-01-20T18:55:19.686Z [INFO] Source dependencies: [
+  {
+    "groupId": "org.springframework.boot",
+    "artifactId": "spring-boot-starter-data-mongodb",
+    "type": "jar",
+    "version": "4.0.1",
+    "scope": "compile",
+    "module": "product-service"
+  },
+  {
+    "groupId": "org.springframework.boot",
+    "artifactId": "spring-boot-starter-webmvc",
+    "type": "jar",
+    "version": "4.0.1",
+    "scope": "compile",
+    "module": "product-service"
+  },
+  {
+    "groupId": "org.projectlombok",
+    "artifactId": "lombok",
+    "type": "jar",
+    "version": "1.18.42",
+    "scope": "compile",
+    "module": "product-service"
+  },
+  {
+    "groupId": "org.springframework.boot",
+    "artifactId": "spring-boot-starter-data-mongodb-test",
+    "type": "jar",
+    "version": "4.0.1",
+    "scope": "test",
+    "module": "product-service"
+  },
+  {
+    "groupId": "org.springframework.boot",
+    "artifactId": "spring-boot-starter-webmvc-test",
+    "type": "jar",
+    "version": "4.0.1",
+    "scope": "test",
+    "module": "product-service"
+  },
+  {
+    "groupId": "java",
+    "artifactId": "*",
+    "version": "17"
+  }
+]
+2026-01-20T18:55:19.686Z [INFO] validateAndUpdateTargets, targets: [object Object]
+2026-01-20T18:55:19.686Z [WARN] Upgrading project with Spring Boot 4.0.1 is not supported.
+2026-01-20T18:55:19.687Z [INFO] validateAndUpdateTargets, targets: [object Object], group:Spring Boot
+2026-01-20T18:55:19.687Z [WARN] No source dependencies found for Spring Framework. Skipping target dependency validation
+2026-01-20T18:55:19.687Z [INFO] validateAndUpdateTargets, targets: [object Object], group:Spring Framework
+2026-01-20T18:55:19.687Z [WARN] No source dependencies found for Spring Security. Skipping target dependency validation
+2026-01-20T18:55:19.687Z [INFO] validateAndUpdateTargets, targets: [object Object], group:Spring Security
+2026-01-20T18:55:19.687Z [WARN] No source dependencies found for Jakarta EE. Skipping target dependency validation
+2026-01-20T18:55:19.687Z [INFO] validateAndUpdateTargets, targets: [object Object], group:Jakarta EE
+2026-01-20T18:55:19.687Z [WARN] No source dependencies found for JUnit. Skipping target dependency validation
+2026-01-20T18:55:19.687Z [INFO] validateAndUpdateTargets, targets: [object Object], group:JUnit
+2026-01-20T18:55:19.688Z [INFO] validateAndUpdateTargets, targets: [object Object], group:Java
+2026-01-20T18:55:19.688Z [INFO] validateAndUpdateTargets, userTargets: [object Object]
+2026-01-20T18:55:19.688Z [INFO] Upgrade route: upgrade `Java` to *21* with oneStepOneFramework=false
+2026-01-20T18:55:19.688Z [INFO] Upgrade route planned: [
+  [
+    {
+      "name": "Java",
+      "groupId": "java",
+      "artifactId": "*",
+      "version": "21",
+      "recipes": [
+        {
+          "id": "com.microsoft.java.UpgradeToJava21",
+          "name": "Upgrade from Java 8 to Java 21",
+          "description": "Migrate Java 8 to Java 21.",
+          "url": "https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava21",
+          "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.UpgradeToJava21` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 21 from any previous version larger than Java 8.\n"
+        }
+      ],
+      "supportedSources": [
+        {
+          "groupId": "java",
+          "artifactId": "*",
+          "version": ">=8 <21"
+        },
+        {
+          "name": "Java",
+          "groupId": "java",
+          "artifactId": "*",
+          "version": "11",
+          "recipes": [
+            {
+              "id": "com.microsoft.java.UpgradeToJava11",
+              "name": "Upgrade from Java 8 to Java 11",
+              "description": "Migrate Java 8 to Java 11.",
+              "url": "https://docs.openrewrite.org/recipes/java/migrate/java8tojava11",
+              "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.Java8toJava11` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 11 from any previous version larger than Java 8.\n"
+            }
+          ],
+          "supportedSources": [
+            {
+              "groupId": "java",
+              "artifactId": "*",
+              "version": ">=8 <11"
+            }
+          ],
+          "effects": [
+            {
+              "groupId": "java",
+              "artifactId": "*",
+              "version": "11"
+            }
+          ]
+        },
+        {
+          "name": "Java",
+          "groupId": "java",
+          "artifactId": "*",
+          "version": "17",
+          "recipes": [
+            {
+              "id": "com.microsoft.java.UpgradeToJava17",
+              "name": "Upgrade from Java 8 to Java 17",
+              "description": "Migrate Java 8 to Java 17.",
+              "url": "https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava17",
+              "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.UpgradeToJava17` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 17 from any previous version larger than Java 8.\n"
+            }
+          ],
+          "supportedSources": [
+            {
+              "groupId": "java",
+              "artifactId": "*",
+              "version": ">=8 <17"
+            },
+            {
+              "name": "Java",
+              "groupId": "java",
+              "artifactId": "*",
+              "version": "11",
+              "recipes": [
+                {
+                  "id": "com.microsoft.java.UpgradeToJava11",
+                  "name": "Upgrade from Java 8 to Java 11",
+                  "description": "Migrate Java 8 to Java 11.",
+                  "url": "https://docs.openrewrite.org/recipes/java/migrate/java8tojava11",
+                  "content": "\n- Apply OpenRewrite recipe `org.openrewrite.java.migrate.Java8toJava11` in recipe lib `org.openrewrite.recipe:rewrite-migrate-java:2.31.1` to make initial code changes for upgrading Java project to Java 11 from any previous version larger than Java 8.\n"
+                }
+              ],
+              "supportedSources": [
+                {
+                  "groupId": "java",
+                  "artifactId": "*",
+                  "version": ">=8 <11"
+                }
+              ],
+              "effects": [
+                {
+                  "groupId": "java",
+                  "artifactId": "*",
+                  "version": "11"
+                }
+              ]
+            }
+          ],
+          "effects": [
+            {
+              "groupId": "java",
+              "artifactId": "*",
+              "version": "17"
+            }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "groupId": "java",
+          "artifactId": "*",
+          "version": "21"
+        }
+      ]
+    }
+  ]
+]
+2026-01-20T18:55:19.713Z [ERROR] 'git' is not recognized as an internal or external command,
+operable program or batch file.
+
