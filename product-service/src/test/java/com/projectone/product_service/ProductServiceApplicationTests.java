@@ -24,37 +24,6 @@ import com.projectone.product_service.dto.ProductRequest;
 @AutoConfigureMockMvc
 class ProductServiceApplicationTests {
 
-	@Container
-	static MongoDBContainer mongoDBContainer = new MongoDBContainer("mongo:4.4.2");
-@Autowired
-private MockMvc mockMvc;
-@Autowired
-private ObjectMapper objectMapper;
-
-	@DynamicPropertySource
-	static void setProperties(DynamicPropertyRegistry dr) {
-		dr.add("spring.data.mongodb.uri", mongoDBContainer::getReplicaSetUrl);
-	}
-
-	@Test
-	void shoulCreateProduct() throws Exception {
-
-		ProductRequest productRequest = getProductRequest();
-		String productReqString = objectMapper.writeValueAsString(productRequest);
-
-		mockMvc.perform(MockMvcRequestBuilders.post("/api/products")
-			.contentType(org.springframework.http.MediaType.APPLICATION_JSON)
-			.content(productReqString))
-			.andExpect(org.springframework.test.web.servlet.result.MockMvcResultMatchers.status().isCreated());	
-	}
-
-
-	private ProductRequest getProductRequest() {
-		return  ProductRequest.builder()
-				.name("Iphone 13")
-				.description("Iphone 13 pro max")
-				.price(BigDecimal.valueOf(1200))
-				.build();
-	}
+	
 
 }

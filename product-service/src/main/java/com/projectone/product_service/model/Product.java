@@ -10,7 +10,7 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
-@Document(value = "product")
+@Document(collection = "products")
 @AllArgsConstructor
 @NoArgsConstructor
 @Builder
