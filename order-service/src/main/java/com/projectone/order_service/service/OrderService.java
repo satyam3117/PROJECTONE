@@ -4,14 +4,19 @@ import java.util.List;
 import java.util.UUID;
 
 import org.springframework.stereotype.Service;
+import lombok.RequiredArgsConstructor;
 
 import com.projectone.order_service.dto.OrderLineItemsDto;
 import com.projectone.order_service.dto.OrderRequest;
 import com.projectone.order_service.model.Order;
 import com.projectone.order_service.model.OrderLineItems;
+import com.projectone.order_service.repository.OrderRepository;
 
 @Service
+@RequiredArgsConstructor
 public class OrderService {
+
+    private final OrderRepository orderRepository;
     
     public void placeOrder(OrderRequest orderRequest) {
         
@@ -24,6 +29,8 @@ public class OrderService {
                      .toList();
         
         order.setOrderLineItemsList(orderLineItems);
+
+        orderRepository.save(order);
        
       
     }
